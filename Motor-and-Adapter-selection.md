@@ -237,7 +237,7 @@ Both motors operate reliably with the selected **12V, 3A power adapter** and pro
 
 ### Final Selections
 
-* ->**12V, 3A Adapter** → 30 RPM Motor, 100 RPM Motor, Water Pump, Relay Module
-* -> **5V, 2A Adapter** → ESP32, Servo Motor
-* -> **12V, 30 RPM DC Geared Motor** → Aarati Rotation
-* -> **12V, 100 RPM DC Geared Motor** → Ritual Mechanism Movement
+*  **12V, 3A Adapter** → 30 RPM Motor, 100 RPM Motor, Water Pump, Relay Module
+*  **5V, 2A Adapter** → ESP32, Servo Motor
+*  **12V, 30 RPM DC Geared Motor** → Aarati Rotation
+*  **12V, 100 RPM DC Geared Motor** → Ritual Mechanism Movement
